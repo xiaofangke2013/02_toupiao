@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "build": "echo 'Please configure Vercel Root Directory to client folder' && exit 0"
+  }
+}
