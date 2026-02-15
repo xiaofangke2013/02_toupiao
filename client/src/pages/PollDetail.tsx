@@ -156,7 +156,7 @@ const PollDetail = () => {
                 <YAxis dataKey="text" type="category" width={100} tick={{ fontSize: 12 }} />
                 <Tooltip cursor={{ fill: 'transparent' }} />
                 <Bar dataKey="votes" fill="#4f46e5" radius={[0, 4, 4, 0]}>
-                    {poll.options.map((entry, index) => (
+                    {poll.options.map((_, index) => (
                         <Cell key={`cell-${index}`} fill={['#4f46e5', '#818cf8', '#6366f1'][index % 3]} />
                     ))}
                 </Bar>

@@ -1,4 +1,4 @@
-import { createContext, useState, useEffect, ReactNode, useContext } from 'react';
+import { createContext, useState, useEffect, type ReactNode, useContext } from 'react';
 import type { User } from '../types';
 
 interface AuthContextType {
